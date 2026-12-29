@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#102d25" />
+  <meta name="description" content="一园洋浦：昆明学院洋浦校区交互式校园志。漫游简化 3D 校园沙盘、认识 20 个教学单位，并如实区分官方资料与示意推断。" />
+  <title>一园洋浦 · 昆明学院校园交互志</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23102d25'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23d8ba7e' stroke-width='1.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='serif' font-size='29' font-weight='700' fill='%23f2ead8'%3E洋%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./fonts/fonts.css?v=e2b1e06458" />
+  <link rel="stylesheet" href="./styles.css?v=f0457146af" />
+  <link rel="stylesheet" href="./styles-map.css?v=d420c9944d" />
+  <link rel="stylesheet" href="./styles-pages.css?v=7b6c523f34" />
+</head>
+<body data-view="cover">
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader" hidden>
+    <button class="brand" type="button" data-nav="overview" aria-label="回到初见">
+      <span class="brand__mark" aria-hidden="true">KMU</span>
+      <span class="brand__text">
+        <strong>一园洋浦</strong>
+        <small>KUNMING UNIVERSITY ATLAS</small>
+      </span>
+    </button>
+    <nav class="primary-nav" aria-label="主导航">
+      <button type="button" data-nav="overview">初见</button>
+      <button type="button" data-nav="map">漫游</button>
+      <button type="button" data-nav="colleges">问学</button>
+      <button type="button" data-nav="archive">风物</button>
+      <button type="button" data-nav="method">存疑</button>
+    </nav>
+    <div class="header-meta" aria-label="资料核对日期">
+      <span>资料核对</span>
+      <b>2026.12.25</b>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =====================================================
+         00 · 入校
+         ===================================================== -->
+    <section class="view view-cover" data-view="cover" id="view-cover" aria-labelledby="coverTitle">
+      <div class="cover__topo" aria-hidden="true"></div>
+      <div class="cover__top">
+        <span>昆明学院 · 洋浦校区</span>
+        <span>交互式校园志 / VOL. 01</span>
+        <span>云南 · 昆明</span>
+      </div>
+
+      <div class="cover__main">
+        <div class="cover__copy">
+          <p class="cover__kicker"><span></span> A CAMPUS ATLAS IN SPRING CITY</p>
+          <h1 class="cover__orbit" id="coverTitle" aria-label="一园洋浦">
+            <span class="cover__orbit-track cover__orbit-track--outer" aria-hidden="true"></span>
+            <span class="cover__orbit-track cover__orbit-track--inner" aria-hidden="true"></span>
+            <span class="cover__orbit-char cover__orbit-char--1" aria-hidden="true">一</span>
+            <span class="cover__orbit-char cover__orbit-char--2" aria-hidden="true">园</span>
+            <span class="cover__orbit-char cover__orbit-char--3" aria-hidden="true">洋</span>
+            <span class="cover__orbit-char cover__orbit-char--4" aria-hidden="true">浦</span>
+            <span class="cover__orbit-core" aria-hidden="true">
+              <small>KUNMING · YANGPU</small>
+              <strong>2026</strong>
+              <em>CAMPUS ATLAS</em>
+            </span>
+          </h1>
+          <p class="cover__sub">把一座校园，读成一园山水。</p>
+          <p class="cover__lead">
+            一步一景的洋浦校区，藏着二十个学院的来路，也藏着每一栋楼尚未被写下的故事。
+            从一页校史出发，走进这座可以旋转、点选的校园。
+          </p>
+          <div class="cover__edition">
+            <span>壹 · 立体沙盘</span>
+            <span>贰 · 学院图谱</span>
+            <span>叁 · 风物档案</span>
+          </div>
+        </div>
+
+        <figure class="cover__arch">
+          <div class="cover__arch-frame">
+            <img src="./assets/photos/scenery-01.jpg" alt="秋日听心湖畔与彩林，官方校园风光照片" />
+          </div>
+          <figcaption>
+            <span>听心湖畔</span>
+            <span>校园风光 / 官方图</span>
+          </figcaption>
+          <div class="cover__seal" aria-hidden="true">
+            <span>KMU</span>
+            <small>1903—<br />2026</small>
+          </div>
+        </figure>
+      </div>
+
+      <div class="cover__bottom">
+        <div class="cover__coords">
+          <span>KUNMING · YUNNAN</span>
+          <span>JINGKAI · PU XIN RD.</span>
+        </div>
+        <button class="enter-button" id="enterButton" type="button">
+          <span class="enter-button__ring" aria-hidden="true"><i></i></span>
+          <span class="enter-button__copy">
+            <small>点击启封</small>
+            <strong>推门，初见昆院</strong>
+          </span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </button>
+        <span class="cover__note">建议在桌面端漫游 · 支持触屏</span>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         01 · 初见
+         ===================================================== -->
+    <section class="view view-overview is-waiting" data-view="overview" id="view-overview" aria-labelledby="overviewTitle" hidden>
+      <div class="overview-wrap">
+        <div class="chapter-line">
+          <span><b>01</b> / 初见</span>
+          <i></i>
+          <span>KUNMING UNIVERSITY · YANGPU CAMPUS</span>
+        </div>
+
+        <div class="overview-grid">
+          <article class="overview-copy">
+            <p class="section-kicker">云南 · 昆明 · 经开区浦新路 2 号</p>
+            <h1 id="overviewTitle">
+              在春城，<br />
+              读一所<span>生长在园中</span><br />
+              <em class="overview-title-tail">的大学。</em>
+            </h1>
+            <p class="overview-lead">
+              昆明学院是 2004 年 5 月经教育部批准，在原昆明大学和昆明师范高等专科学校基础上组建的全日制公办普通本科高校。学校地处中国（云南）自由贸易试验区昆明片区，总占地面积 <strong>2439.18 亩</strong>。
+            </p>
+            <p class="overview-body">
+              办学历史可追溯至 1903 年云南高等学堂。1927 至 1930 年，人民音乐家聂耳就读于云南省立第一师范学校。如今的昆院，设有 20 个教学单位、65 个本科专业，是一所涵盖 11 个学科门类的综合性应用型大学。
+            </p>
+
+            <div class="overview-motto">
+              <span>校训</span>
+              <p>明德至善<i>·</i>知行利物</p>
+              <small>MOTTO OF KUNMING UNIVERSITY</small>
+            </div>
+
+            <dl class="overview-stats" aria-label="学校概览数据">
+              <div>
+                <dt>组建</dt>
+                <dd><b>2004</b><small>年</small></dd>
+              </div>
+              <div>
+                <dt>总占地</dt>
+                <dd><b>2439.18</b><small>亩</small></dd>
+              </div>
+              <div>
+                <dt>教学单位</dt>
+                <dd><b>20</b><small>个</small></dd>
+              </div>
+              <div>
+                <dt>本科专业</dt>
+                <dd><b>65</b><small>个</small></dd>
+              </div>
+            </dl>
+
+            <div class="overview-links">
+              <button type="button" class="text-link" data-nav="archive" data-archive-tab="intro">阅读完整校情 <span>↗</span></button>
+              <span class="link-sep"></span>
+              <span class="source-inline">数据来源：昆明学院官网《学校简介》</span>
+            </div>
+          </article>
+
+          <aside class="overview-visual" aria-label="校园影像与资料说明">
+            <div class="overview-photo">
+              <img src="./assets/photos/library.jpg" alt="晚霞中的昆明学院图书馆，官方实景照片" />
+              <div class="overview-photo__tag"><span>01</span> 图书馆 · 校园中心</div>
+            </div>
+            <figure class="overview-mini">
+              <img src="./assets/photos/scenery-07.jpg" alt="观物山远眺校园，官方校园风光照片" />
+              <figcaption>观物远眺</figcaption>
+            </figure>
+            <div class="overview-stamp" aria-hidden="true">
+              <span>洋浦</span>
+              <small>YANGPU<br />CAMPUS</small>
+            </div>
+            <p class="overview-visual__note">校园实景来自昆明学院官网，已保存为本地图像。</p>
+          </aside>
+        </div>
+
+        <div class="decision" id="decision">
+          <div class="waiting-panel" id="waitingPanel" role="status" aria-live="polite">
+            <div class="waiting-orbit" aria-hidden="true"><i></i></div>
+            <div class="waiting-copy">
+              <span>请先读一会儿</span>
+              <p>读完上面的昆院初见，入口就会浮现。</p>
+            </div>
+            <div class="waiting-progress" aria-hidden="true"><i></i></div>
+            <button type="button" class="waiting-skip" id="skipWait">立即展开 <span>→</span></button>
+          </div>
+
+          <div class="choices" id="choices" aria-hidden="true">
+            <div class="choices__head">
+              <div>
+                <span class="mini-kicker">CHOOSE YOUR WAY IN</span>
+                <h2>现在，想先看哪一面？</h2>
+              </div>
+              <p>一条路线走进空间，另一条路线走进学科。</p>
+            </div>
+
+            <div class="choice-grid">
+              <button class="choice choice--map" type="button" data-nav="map" aria-label="第一个选项：漫游洋浦，打开立体校园地图">
+                <span class="choice__no">01</span>
+                <span class="choice__glyph" aria-hidden="true">园</span>
+                <span class="choice__content">
+                  <span class="choice__en">EXPLORE IN 3D</span>
+                  <strong>漫游洋浦</strong>
+                  <span class="choice__desc">推开立体沙盘，点选每一栋楼，读懂它的构造、年月与用途。</span>
+                  <span class="choice__meta">82 栋建筑 · 13 处场馆地标 · 5 个建模图层</span>
+                </span>
+                <span class="choice__arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M5 12h13M12 6l6 6-6 6" /></svg>
+                </span>
+              </button>
+
+              <button class="choice choice--colleges" type="button" data-nav="colleges" aria-label="第二个选项：问学昆院，打开二十个学院">
+                <span class="choice__no">02</span>
+                <span class="choice__glyph" aria-hidden="true">学</span>
+                <span class="choice__content">
+                  <span class="choice__en">TWENTY SCHOOLS, ONE SPIRIT</span>
+                  <strong>问学昆院</strong>
+                  <span class="choice__desc">从二十个教学单位出发，读一读每所学院的师资与来时路。</span>
+                  <span class="choice__meta">20 个教学单位 · 师资力量 · 办学历史</span>
+                </span>
+                <span class="choice__arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M5 12h13M12 6l6 6-6 6" /></svg>
+                </span>
+              </button>
+            </div>
+
+            <div class="choices__minor">
+              <button type="button" data-nav="archive" data-archive-tab="scenery"><span>先看看</span> 昆院风物</button>
+              <button type="button" data-nav="method"><span>先弄明白</span> 哪些是猜测</button>
+              <span class="choices__minor-note">所有页面均可从顶部导航随时切换</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         02 · 漫游洋浦
+         ===================================================== -->
+    <section class="view view-map" data-view="map" id="view-map" aria-labelledby="mapTitle" hidden>
+      <div class="map-workspace" id="mapWorkspace">
+        <aside class="map-sidebar" id="mapSidebar" aria-label="地图建模图层与地点名录">
+          <div class="map-sidebar__head">
+            <div>
+              <span class="mini-kicker">02 / WALK THE CAMPUS</span>
+              <h1 id="mapTitle">把洋浦<br />捧在掌心</h1>
+              <p>一座可旋转、缩放、点选的简化校园沙盘。位置与平面尺度来自官方数字地图公开数据。</p>
+            </div>
+            <button class="sidebar-close" id="sidebarClose" type="button" aria-label="收起名录与图层">×</button>
+          </div>
+
+          <label class="map-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.2 4.2" /></svg>
+            <input id="mapSearch" type="search" placeholder="搜索楼宇、湖泊、场馆…" autocomplete="off" aria-label="搜索地图地点" />
+            <kbd>/</kbd>
+          </label>
+
+          <section class="layer-section" aria-labelledby="layerTitle">
+            <div class="section-row">
+              <h2 id="layerTitle">建模图层 <small>MODEL LAYERS</small></h2>
+              <span class="section-row__no">01</span>
+            </div>
+            <div class="layer-grid" id="layerToggles">
+              <button type="button" class="layer-toggle" role="switch" aria-checked="true" data-layer="buildings">
+                <span class="layer-toggle__icon layer-toggle__icon--building" aria-hidden="true"></span>
+                <span>建筑群</span><i aria-hidden="true"></i>
+              </button>
+              <button type="button" class="layer-toggle" role="switch" aria-checked="true" data-layer="water">
+                <span class="layer-toggle__icon layer-toggle__icon--water" aria-hidden="true"></span>
+                <span>水系</span><i aria-hidden="true"></i>
+              </button>
+              <button type="button" class="layer-toggle" role="switch" aria-checked="true" data-layer="sports">
+                <span class="layer-toggle__icon layer-toggle__icon--sport" aria-hidden="true"></span>
+                <span>运动场</span><i aria-hidden="true"></i>
+              </button>
+              <button type="button" class="layer-toggle" role="switch" aria-checked="true" data-layer="roads">
+                <span class="layer-toggle__icon layer-toggle__icon--road" aria-hidden="true"></span>
+                <span>道路</span><i aria-hidden="true"></i>
+              </button>
+              <button type="button" class="layer-toggle" role="switch" aria-checked="true" data-layer="greens">
+                <span class="layer-toggle__icon layer-toggle__icon--green" aria-hidden="true"></span>
+                <span>绿化</span><i aria-hidden="true"></i>
+              </button>
+              <button type="button" class="layer-toggle" role="switch" aria-checked="true" data-layer="labels" id="labelToggle">
+                <span class="layer-toggle__icon layer-toggle__icon--label" aria-hidden="true"></span>
+                <span>地名标注</span><i aria-hidden="true"></i>
+              </button>
+            </div>
+            <p class="layer-note"><span></span> 所有楼体均为示意重建，非测绘模型。</p>
+          </section>
+
+          <section class="directory-section" aria-labelledby="directoryTitle">
+            <div class="section-row">
+              <h2 id="directoryTitle">地点名录 <small>DIRECTORY</small></h2>
+              <span class="section-row__no" id="directoryCount">—</span>
+            </div>
+            <div class="category-chips" id="categoryChips" role="group" aria-label="按类别筛选地点"></div>
+            <div class="map-directory" id="mapDirectory"></div>
+            <p class="directory-empty" id="directoryEmpty" hidden>没有找到对应地点，试试“图书馆”“听心湖”或“综合馆”。</p>
+          </section>
+
+          <div class="sidebar-foot">
+            <span class="sidebar-foot__dot"></span>
+            <span>拖动旋转 · 滚轮缩放 · 点选楼宇</span>
+            <button type="button" data-nav="method">模型边界说明 ↗</button>
+          </div>
+        </aside>
+
+        <button class="sidebar-scrim" id="sidebarScrim" type="button" aria-label="关闭名录与图层" tabindex="-1"></button>
+
+        <div class="map-stage" id="mapStage">
+          <div class="map-canvas" id="mapCanvas" aria-hidden="true"></div>
+          <div class="map-labels" id="mapLabels" aria-label="校园地图地名标注"></div>
+
+          <button class="mobile-panel-btn" id="mobilePanelBtn" type="button" aria-expanded="false">
+            <span>名录 / 图层</span>
+            <small>查找楼宇 · 切换显示</small>
+          </button>
+
+          <div class="stage-tag">
+            <span class="stage-tag__dot"></span>
+            YANGPU / 3D SCHEMATIC MODEL
+          </div>
+
+          <div class="stage-compass" aria-hidden="true" title="转动视角时，指北针同步旋转">
+            <span class="stage-compass__n">N</span>
+            <span class="stage-compass__arrow" id="compassArrow"><i></i><b></b></span>
+          </div>
+
+          <div class="stage-zoom" aria-label="地图缩放控制">
+            <button type="button" id="zoomIn" aria-label="放大地图">＋</button>
+            <button type="button" id="zoomOut" aria-label="缩小地图">－</button>
+            <button type="button" id="resetView" aria-label="复位到全景视角">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5M6 10v8h12v-8" /></svg>
+            </button>
+          </div>
+
+          <div class="stage-presets" aria-label="快捷视角">
+            <span>视角</span>
+            <button type="button" data-preset="panorama">全景</button>
+            <button type="button" data-preset="academy">书院</button>
+            <button type="button" data-preset="lake">湖畔</button>
+            <button type="button" data-preset="sports">运动</button>
+          </div>
+
+          <div class="stage-hint" id="stageHint">
+            <span><i class="mouse-dot"></i>拖动旋转</span>
+            <span><i class="wheel-line"></i>滚轮缩放</span>
+            <span><i class="click-dot"></i>点击一栋楼</span>
+          </div>
+
+          <div class="map-loading" id="mapLoading" role="status">
+            <div class="map-loading__cubes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <p>正在搭建洋浦沙盘…</p>
+            <small>读取公开几何参数 · 简化重绘中</small>
+          </div>
+        </div>
+
+        <aside class="detail-panel" id="detailPanel" tabindex="-1" aria-label="地点详情" aria-live="off" hidden>
+          <div class="detail-scroll" id="detailContent"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         03 · 问学昆院
+         ===================================================== -->
+    <section class="view view-colleges" data-view="colleges" id="view-colleges" aria-labelledby="collegesTitle" hidden>
+      <div class="page-shell colleges-page">
+        <header class="colleges-head">
+          <div class="chapter-line">
+            <span><b>03</b> / 问学</span>
+            <i></i>
+            <span>TWENTY SCHOOLS, ONE SPIRIT</span>
+          </div>
+          <div class="colleges-head__row">
+            <div>
+              <p class="section-kicker">昆明学院 · 二十个教学单位</p>
+              <h1 id="collegesTitle">二十扇门，<br />通往同一座<span>学问的园子</span>。</h1>
+            </div>
+            <div class="colleges-head__copy">
+              <p>从经世商学到格物理工，从百年师范到艺境生民——这里列出昆明学院官网《教学机构》的全部 20 个教学单位。</p>
+              <p class="colleges-head__hint"><span></span>点击任意学院，查看其师资力量与办学历史。</p>
+            </div>
+          </div>
+        </header>
+
+        <div class="college-legend" aria-label="导航分组说明">
+          <span class="college-legend__label">本页导航分组</span>
+          <div id="collegeLegend"></div>
+          <em>分组为浏览编排，非官方学科分类</em>
+        </div>
+
+        <div class="college-grid" id="collegeGrid"></div>
+
+        <footer class="colleges-foot">
+          <span>排序与名称照录：昆明学院官网《教学机构》</span>
+          <span>师资与沿革：各学院官方简介 · 2024—2025</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         04 · 昆院风物
+         ===================================================== -->
+    <section class="view view-archive" data-view="archive" id="view-archive" aria-labelledby="archiveTitle" hidden>
+      <div class="page-shell archive-page">
+        <header class="archive-head">
+          <div class="chapter-line">
+            <span><b>04</b> / 风物</span>
+            <i></i>
+            <span>THE UNIVERSITY ARCHIVE</span>
+          </div>
+          <div class="archive-head__row">
+            <div>
+              <p class="section-kicker">校情 · 标识 · 位置 · 风光</p>
+              <h1 id="archiveTitle">一所大学的<br /><span>六页底稿</span>。</h1>
+            </div>
+            <p>从一页校史到一帧湖光，把散落在官网里的昆院资料，收进同一排书架。</p>
+          </div>
+        </header>
+
+        <div class="archive-layout">
+          <nav class="archive-tabs" id="archiveTabs" role="tablist" aria-label="昆院档案栏目"></nav>
+          <div class="archive-content" id="archiveContent" role="tabpanel" tabindex="-1"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         05 · 资料与猜测
+         ===================================================== -->
+    <section class="view view-method" data-view="method" id="view-method" aria-labelledby="methodTitle" hidden>
+      <div class="page-shell method-page">
+        <header class="method-head">
+          <div class="chapter-line">
+            <span><b>05</b> / 存疑</span>
+            <i></i>
+            <span>SOURCES, INFERENCES &amp; OPEN QUESTIONS</span>
+          </div>
+          <p class="section-kicker">把话说清楚，比把页面做漂亮更重要</p>
+          <h1 id="methodTitle">哪些是<span>真的</span>，<br />哪些是<span class="method-title__guess">猜的</span>？</h1>
+          <p class="method-lead">
+            这个原型把“官方可核的事实”与“为了呈现效果而做的设计判断”分开标记。下面是一份可以直接交给校方核对的清单。
+          </p>
+          <div class="method-summary" id="methodSummary"></div>
+        </header>
+        <div id="methodContent"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 学院详情阅读层 -->
+  <div class="reader" id="collegeReader" role="dialog" aria-modal="true" aria-labelledby="readerTitle" hidden>
+    <div class="reader__inner" id="readerInner"></div>
+  </div>
+
+  <!-- 风光图灯箱 -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="校园风光大图" hidden>
+    <button class="lightbox__backdrop" type="button" data-action="lightbox-close" aria-label="关闭大图"></button>
+    <div class="lightbox__stage">
+      <button class="lightbox__close" type="button" data-action="lightbox-close" aria-label="关闭大图">×</button>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" id="lightboxPrev" aria-label="上一张">←</button>
+      <figure>
+        <img id="lightboxImg" src="" alt="" />
+        <figcaption>
+          <span id="lightboxIndex">01</span>
+          <strong id="lightboxCaption"></strong>
+          <small>图源：昆明学院官网《校园风光》</small>
+        </figcaption>
+      </figure>
+      <button class="lightbox__nav lightbox__nav--next" type="button" id="lightboxNext" aria-label="下一张">→</button>
+    </div>
+  </div>
+
+  <div class="sr-only" id="liveRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <noscript>
+    <div class="noscript">请启用 JavaScript。立体校园沙盘与学院详情需要 JavaScript 才能运行。</div>
+  </noscript>
+
+  <div class="boot-fallback" id="bootFallback" role="alert" hidden>
+    <div class="boot-fallback__card">
+      <span class="boot-fallback__mark" aria-hidden="true">KMU</span>
+      <p class="boot-fallback__eyebrow">YANGPU CAMPUS ATLAS</p>
+      <h2>页面没有正常启动。</h2>
+      <p>请先刷新一次。如果仍然停在这里：可以直接双击项目里的 <strong>index.html</strong> 离线打开；也可以换用新版 Chrome、Edge、Firefox 或 Safari。</p>
+      <div class="boot-fallback__actions">
+        <button type="button" onclick="location.reload()">重新加载</button>
+        <a href="./index.html">重新打开页面</a>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="./js/app.bundle.js?v=6d3ee9b6ff"></script>
+  <script>
+    (function () {
+      function showBootFallback() {
+        if (!document.body || document.body.getAttribute("data-app-ready") === "1") return;
+        var panel = document.getElementById("bootFallback");
+        if (panel) panel.hidden = false;
+      }
+      window.setTimeout(showBootFallback, 6500);
+      window.addEventListener("error", function (event) {
+        if (event && event.target && event.target.tagName === "SCRIPT") {
+          window.setTimeout(showBootFallback, 50);
+        }
+      }, true);
+    })();
+  </script>
+</body>
+</html>

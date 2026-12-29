@@ -1,0 +1,33 @@
+name: 使用疑问 / 讨论
+description: 对操作、设计、数据口径或项目实现有疑问
+title: "[疑问] "
+labels:
+  - question
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提问。可以问怎么用、某个数字从哪里来、某个推断为什么标“待确认”，或对代码和视觉提出建议。
+  - type: textarea
+    id: question
+    attributes:
+      label: 你的问题
+      placeholder: 请尽量具体，例如“为什么排球场标成了示意？”或“怎样替换成自己的校园数据？”
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: 相关页面或路由
+      placeholder: 例如：/#/map、/#/colleges、/#/method 或 README 的某个章节
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充信息
+      description: 浏览器、设备、截图，或你已经查过的资料。
+  - type: checkboxes
+    id: search
+    attributes:
+      label: 提交前
+      options:
+        - label: 我已经在 README、/method 或已有 Issue 里找过答案

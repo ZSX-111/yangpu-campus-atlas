@@ -1,0 +1,37 @@
+{
+  "name": "yangpu-campus-atlas",
+  "version": "2.0.0",
+  "private": true,
+  "description": "一园洋浦 · 昆明学院洋浦校区交互式校园志（非官方原型）",
+  "homepage": "https://zsx-111.github.io/yangpu-campus-atlas/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZSX-111/yangpu-campus-atlas.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZSX-111/yangpu-campus-atlas/issues"
+  },
+  "keywords": [
+    "kunming-university",
+    "campus-map",
+    "threejs",
+    "interactive-website",
+    "github-pages",
+    "education"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "stage": "node scripts/stage.mjs",
+    "serve": "node server.js",
+    "start": "node server.js",
+    "check": "node scripts/check.mjs",
+    "verify": "npm run build && npm run check"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

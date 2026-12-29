@@ -1,0 +1,62 @@
+name: 资料纠错 / 补充
+description: 指出建筑、学院、校史或建模中的事实错误，或提供可核对的官方依据
+title: "[资料] "
+labels:
+  - data
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎纠错！请尽量附上**可公开访问的官方链接**、页面标题与日期，或官方文件截图。
+        本项目会把“官方可核”“部分可核”“示意推断”“暂无公开”分开标注，所以请不要只给结论，也请说明依据。
+  - type: input
+    id: item
+    attributes:
+      label: 涉及的对象
+      placeholder: 例如：图书馆 → 什么时候建造；或 教师教育学院 → 师资力量
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: 页面位置
+      description: 给出视图或直达路由最方便。
+      placeholder: 例如：/#/map/library 或 /#/colleges/jiaoshi
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 现在页面写的是
+      description: 原文照录即可，方便定位。
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: 应改为
+      description: 请给出建议文字；不确定的地方也可以标注“待确认”。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 官方依据
+      description: 官方页面链接、发布/更新日期、文件标题，或可核对的文件截图。
+      placeholder: https://… （标题，日期）
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: 是否愿意署名
+      placeholder: 可填写 GitHub 用户名或希望显示的称呼；不填则按匿名贡献处理
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 说明
+      options:
+        - label: 我确认以上依据来自公开、可核对的来源
+          required: true
+        - label: 我同意将这条更正用于网站和资料的后续修订
+          required: true

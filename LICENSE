@@ -1,0 +1,38 @@
+MIT License
+
+Copyright (c) 2026 一园洋浦 · 昆明学院校园交互志 contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+Scope note (not part of the MIT permission text above)
+
+This license covers original source code, data compilation and documentation
+in this repository. It does NOT grant rights to:
+
+  * the name, logo or identity marks of Kunming University (昆明学院);
+  * official introduction texts, photographs or other works whose rights
+    belong to Kunming University or their original authors (see
+    SOURCES_AND_ASSUMPTIONS.md for the source of each asset);
+  * third-party fonts (SIL Open Font License) or Three.js / OrbitControls
+    (MIT, their own copyright notices apply).
+
+Official photographs, the logo and quoted factual materials are included for
+this non-official prototype's display and commentary. If a rights holder asks
+for removal or correction, open an issue or contact the repository owner.

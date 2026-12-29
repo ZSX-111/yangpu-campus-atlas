@@ -1,0 +1,68 @@
+name: 故障反馈 / 打不开
+description: 页面打不开、加载缓慢、显示异常，或 3D 沙盘无法互动
+title: "[故障] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        谢谢反馈。请尽量写清“用哪个浏览器、从哪个地址、看到什么”，方便复现问题。
+        如果页面能打开但停在某个错误提示，请把提示文字或截图一起贴上。
+  - type: input
+    id: entry
+    attributes:
+      label: 你是怎样打开页面的？
+      description: 在线地址、GitHub Pages、`start.bat`、`npm run serve`，或直接双击 `index.html`。
+      placeholder: 例如：https://<账号>.github.io/yangpu-campus-atlas/ 或 双击 index.html
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: 浏览器 / 系统
+      placeholder: 例如：Windows 11 · Edge 142 / Android 15 · Chrome / iPhone · Safari
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么？
+      description: 是完全打不开、白屏、某个按钮没反应、3D 沙盘加载失败，还是加载很慢？请描述具体现象。
+      placeholder: 描述你看到的错误提示、哪些步骤可以稳定复现，以及问题大概多久出现。
+    validations:
+      required: true
+  - type: dropdown
+    id: state
+    attributes:
+      label: 地图页显示的是哪种状态？
+      options:
+        - "3D 沙盘正常"
+        - "自动切换成了 2D 兼容地图"
+        - "卡在“正在搭建洋浦沙盘…”"
+        - "页面完全打不开 / 白屏"
+        - "还没走到地图页 / 不确定"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 例如：打开首页 → 点击“推门，初见昆院” → 点击“漫游洋浦” → 等待 3 秒后白屏。
+      placeholder: 1. …
+        2. …
+        3. …
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 截图、录屏或控制台报错
+      description: 可以直接把截图拖到这里。控制台报错可通过 F12 → Console 查看。
+  - type: checkboxes
+    id: tried
+    attributes:
+      label: 已经试过
+      options:
+        - label: 刷新页面 / 强制刷新（Ctrl + F5 或 Cmd + Shift + R）
+        - label: 换一个浏览器或换网络
+        - label: 下载仓库后直接双击 index.html
+        - label: 确认浏览器开启了硬件加速 / WebGL
